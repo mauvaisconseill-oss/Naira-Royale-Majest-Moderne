@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espace admin — Naira Royale</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="icon" type="image/jpeg" href="img/logo/logo-naira-royale.jpg">
+</head>
+<body class="admin-page">
+  <header class="admin-topbar">
+    <a class="admin-brand" href="index.html">
+      <img src="img/logo/logo-naira-royale.jpg" alt="">
+      <span>Espace boutique</span>
+    </a>
+    <span class="demo-badge">MAQUETTE — données fictives</span>
+    <a class="admin-store-link" href="index.html">Voir la boutique <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <p class="admin-sidebar-label">GESTION</p>
+      <button class="admin-nav-link active" type="button" data-panel="dashboard">
+        <span aria-hidden="true">▦</span> Tableau de bord
+      </button>
+      <button class="admin-nav-link" type="button" data-panel="orders">
+        <span aria-hidden="true">▤</span> Commandes <span class="admin-nav-count">4</span>
+      </button>
+      <button class="admin-nav-link" type="button" data-panel="catalogue">
+        <span aria-hidden="true">◇</span> Catalogue
+      </button>
+      <p class="admin-sidebar-note">Cette page est une démonstration visuelle. Elle n’est pas protégée par une connexion et ne contient aucune donnée réelle.</p>
+    </aside>
+
+    <main class="admin-main">
+      <section class="admin-panel active" id="panel-dashboard">
+        <div class="admin-page-heading">
+          <div>
+            <p class="admin-eyebrow">NAIRA ROYALE · MAQUETTE</p>
+            <h1>Bonjour, bienvenue</h1>
+            <p>Voici un aperçu fictif de l’activité de votre boutique.</p>
+          </div>
+          <button class="admin-primary-button" type="button" data-open-panel="catalogue">＋ Ajouter une robe</button>
+        </div>
+
+        <div class="admin-stats">
+          <article class="admin-stat-card"><span>Commandes fictives</span><strong>4</strong><small>Exemple de données</small></article>
+          <article class="admin-stat-card"><span>Ventes fictives</span><strong>€ 786</strong><small>Exemple de données</small></article>
+          <article class="admin-stat-card"><span>Robes au catalogue</span><strong id="productCount">8</strong><small>+ votre aperçu temporaire</small></article>
+        </div>
+
+        <section class="admin-card">
+          <div class="admin-card-heading">
+            <div><h2>Commandes récentes</h2><p>Exemples uniquement — aucune vraie commande.</p></div>
+            <button class="admin-text-button" type="button" data-open-panel="orders">Voir les commandes</button>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead><tr><th>Référence</th><th>Cliente</th><th>Date</th><th>Montant</th><th>Statut</th></tr></thead>
+              <tbody>
+                <tr><td>#DEMO-1048</td><td>Cliente exemple</td><td>30 nov. 2026</td><td>€ 199,00</td><td><span class="order-status status-paid">Payée · démo</span></td></tr>
+                <tr><td>#DEMO-1047</td><td>Cliente exemple</td><td>29 nov. 2026</td><td>€ 189,00</td><td><span class="order-status status-pending">En préparation · démo</span></td></tr>
+                <tr><td>#DEMO-1046</td><td>Cliente exemple</td><td>28 nov. 2026</td><td>€ 209,00</td><td><span class="order-status status-paid">Expédiée · démo</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="admin-panel" id="panel-orders" hidden>
+        <div class="admin-page-heading">
+          <div><p class="admin-eyebrow">SUIVI DE LA BOUTIQUE</p><h1>Commandes</h1><p>Liste fictive pour prévisualiser le futur espace de gestion.</p></div>
+        </div>
+        <section class="admin-card">
+          <div class="admin-card-heading"><div><h2>Toutes les commandes</h2><p>Ces lignes sont des exemples et ne correspondent à aucun achat.</p></div></div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead><tr><th>Référence</th><th>Cliente</th><th>Article</th><th>Date</th><th>Montant</th><th>Statut</th></tr></thead>
+              <tbody>
+                <tr><td>#DEMO-1048</td><td>Cliente exemple</td><td>Robe Dos Nu Émeraude · M</td><td>30 nov. 2026</td><td>€ 199,00</td><td><span class="order-status status-paid">Payée · démo</span></td></tr>
+                <tr><td>#DEMO-1047</td><td>Cliente exemple</td><td>Robe Halter Bleu Océan · S</td><td>29 nov. 2026</td><td>€ 189,00</td><td><span class="order-status status-pending">En préparation · démo</span></td></tr>
+                <tr><td>#DEMO-1046</td><td>Cliente exemple</td><td>Robe Dos Nu Noir Cuivré · L</td><td>28 nov. 2026</td><td>€ 209,00</td><td><span class="order-status status-paid">Expédiée · démo</span></td></tr>
+                <tr><td>#DEMO-1045</td><td>Cliente exemple</td><td>Robe Halter Ambre Doré · M</td><td>27 nov. 2026</td><td>€ 189,00</td><td><span class="order-status status-paid">Payée · démo</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="admin-panel" id="panel-catalogue" hidden>
+        <div class="admin-page-heading">
+          <div><p class="admin-eyebrow">PRODUITS DE LA BOUTIQUE</p><h1>Catalogue</h1><p>Ajoutez une robe à cet aperçu temporaire.</p></div>
+        </div>
+        <div class="admin-catalogue-layout">
+          <section class="admin-card admin-form-card">
+            <div class="admin-card-heading"><div><h2>Nouvelle robe</h2><p>Le formulaire ne sauvegarde rien sur le site.</p></div></div>
+            <form id="productForm">
+              <label class="admin-field">Nom de la robe<input name="name" type="text" placeholder="Ex. Robe longue dorée" required maxlength="80"></label>
+              <div class="admin-form-row">
+                <label class="admin-field">Prix (€)<input name="price" type="number" min="0.01" step="0.01" placeholder="189,00" required></label>
+                <label class="admin-field">Catégorie
+                  <select name="category" required>
+                    <option value="Halter">Halter</option><option value="Soirée">Soirée</option><option value="Autre">Autre</option>
+                  </select>
+                </label>
+              </div>
+              <label class="admin-field">Description<textarea name="description" rows="3" maxlength="240" placeholder="Décrivez la robe…"></textarea></label>
+              <label class="admin-field">Photo de la robe<input name="image" type="file" accept="image/*"><small>Prévisualisation locale uniquement.</small></label>
+              <button class="admin-primary-button" type="submit">Ajouter à l’aperçu</button>
+              <p class="admin-form-message" id="formMessage" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+          <section class="admin-card admin-preview-card">
+            <div class="admin-card-heading"><div><h2>Aperçu du catalogue</h2><p>Nouvel article visible jusqu’à la fermeture de cette page.</p></div></div>
+            <div class="admin-product-preview" id="productPreview">
+              <div class="admin-product-grid">
+                <article class="admin-product-item"><img src="img/products/robe-bleu-ocean.jpg" alt="Robe Halter Bleu Océan"><div><strong>Robe Halter Bleu Océan</strong><span>€ 189,00 · Halter</span></div></article>
+                <article class="admin-product-item"><img src="img/products/robe-ambre.jpg" alt="Robe Halter Ambre Doré"><div><strong>Robe Halter Ambre Doré</strong><span>€ 189,00 · Halter</span></div></article>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+</html>

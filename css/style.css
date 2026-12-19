@@ -814,8 +814,9 @@ input:focus, select:focus, textarea:focus {
     transform: none;
   }
 
-  .product-sizes {
+  .product-card .product-sizes {
     opacity: 1;
+    pointer-events: auto;
     transform: translate(-50%, 0);
   }
 }
@@ -835,7 +836,7 @@ input:focus, select:focus, textarea:focus {
   transition: var(--transition);
 }
 
-.product-sizes span {
+.product-sizes button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -851,11 +852,22 @@ input:focus, select:focus, textarea:focus {
   font-weight: 600;
   text-align: center;
   box-shadow: 0 1px 5px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.product-sizes button:hover,
+.product-sizes button:focus-visible {
+  border-color: var(--gold);
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--gold-dark);
+  transform: translateY(-2px);
 }
 
 .product-card:hover .product-sizes,
 .product-card:focus-within .product-sizes {
   opacity: 1;
+  pointer-events: auto;
   transform: translate(-50%, 0);
 }
 
@@ -3024,6 +3036,7 @@ body {
   height: 58px;
   width: 83px;
   object-fit: contain;
+  clip-path: inset(2px);
   border-radius: 0;
   border: none;
   box-shadow: none;

@@ -9,7 +9,7 @@
 const PRODUCTS = [
   {
     id: 1,
-    name: "Robe Halter Bleu Océan",
+    name: "Robe bleu océan, pour une allure élégante 😍",
     slug: "robe-halter-bleu-ocean",
     price: 189.00,
     oldPrice: null,
@@ -27,7 +27,7 @@ const PRODUCTS = [
   },
   {
     id: 2,
-    name: "Robe Halter Ambre Doré",
+    name: "Robe ambre doré, pour un look solaire 😍",
     slug: "robe-halter-ambre-dore",
     price: 189.00,
     oldPrice: null,
@@ -45,7 +45,7 @@ const PRODUCTS = [
   },
   {
     id: 3,
-    name: "Robe Halter Fuchsia Sunset",
+    name: "Robe fuchsia et orange, pour une touche colorée 😍",
     slug: "robe-halter-fuchsia-sunset",
     price: 199.00,
     oldPrice: null,
@@ -63,7 +63,7 @@ const PRODUCTS = [
   },
   {
     id: 4,
-    name: "Robe Halter Bleu Royal",
+    name: "Robe bleu royal, élégante pour vos événements 😍",
     slug: "robe-halter-bleu-royal",
     price: 195.00,
     oldPrice: null,
@@ -81,7 +81,7 @@ const PRODUCTS = [
   },
   {
     id: 5,
-    name: "Robe Halter Terracotta",
+    name: "Robe terracotta, pour un look chic et chaleureux 😍",
     slug: "robe-halter-terracotta",
     price: 189.00,
     oldPrice: null,
@@ -99,7 +99,7 @@ const PRODUCTS = [
   },
   {
     id: 6,
-    name: "Robe Dos Nu Émeraude",
+    name: "Robe dos nu émeraude, parfaite pour vos événements 😍",
     slug: "robe-dos-nu-emeraude",
     price: 199.00,
     oldPrice: null,
@@ -117,7 +117,7 @@ const PRODUCTS = [
   },
   {
     id: 7,
-    name: "Robe Halter Violet Rose",
+    name: "Robe violette et rose, pour vous démarquer 😍",
     slug: "robe-halter-violet-rose",
     price: 195.00,
     oldPrice: null,
@@ -135,7 +135,7 @@ const PRODUCTS = [
   },
   {
     id: 8,
-    name: "Robe Dos Nu Noir Cuivré",
+    name: "Robe dos nu noir cuivré, parfaite pour vos soirées 😍",
     slug: "robe-dos-nu-noir-cuivre",
     price: 209.00,
     oldPrice: 229.00,
@@ -485,8 +485,8 @@ function createProductCard(product, showActions = true, showSizes = false) {
             <i class="far fa-eye"></i>
           </a>
         </div>` : ''}
-        ${showSizes ? `<div class="product-sizes" aria-label="Tailles disponibles">
-          ${product.sizes.map(size => `<span>${size}</span>`).join('')}
+        ${showSizes ? `<div class="product-sizes" role="group" aria-label="Choisir une taille">
+          ${product.sizes.map(size => `<button type="button" aria-label="Ajouter la taille ${size} au panier" title="Ajouter la taille ${size} au panier" onclick="addToCart(${product.id}, '${size}')">${size}</button>`).join('')}
         </div>` : ''}
       </div>
       <div class="product-card-info">
@@ -500,11 +500,11 @@ function createProductCard(product, showActions = true, showSizes = false) {
 
 function createEveningPromoCard(contextClass) {
   return `
-    <a class="editorial-promo ${contextClass}" href="catalogue.html" aria-label="Découvrir les robes de soirée">
-      <img src="img/products/robe-noir-cuivre.jpg" alt="Robe de soirée noir cuivré" loading="lazy">
+    <a class="editorial-promo ${contextClass}" href="catalogue.html" aria-label="Découvrir la robe de nuit">
+      <img src="img/products/robe-noir-cuivre.jpg" alt="Robe dos nu noir cuivré" loading="lazy">
       <span class="editorial-promo-content">
         <span class="editorial-promo-eyebrow">La sélection</span>
-        <strong>Robes de soirée</strong>
+        <strong>Robe de nuit</strong>
         <span class="editorial-promo-link">Découvrir <span aria-hidden="true">⟶</span></span>
       </span>
     </a>
